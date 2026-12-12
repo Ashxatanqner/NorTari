@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071725">
+<meta name="description" content="AVERO INVITE PROJECT — A winter New Year celebration invitation.">
+<title>AVERO — Ձմեռային գիշեր</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+<script>
+/* Applies theme + fonts before first paint; everything comes from config.js */
+(function(){var c=window.AVERO_CONFIG;if(!c)return;var r=document.documentElement,t=c.theme||{};
+for(var k in (t.colors||{}))r.style.setProperty('--'+k,t.colors[k]);
+if(t.serifFont)r.style.setProperty('--serif',t.serifFont);if(t.sansFont)r.style.setProperty('--sans',t.sansFont);
+if(t.browserBarColor)document.querySelector('meta[name=theme-color]').content=t.browserBarColor;
+if(t.googleFontsUrl){var l=document.createElement('link');l.rel='stylesheet';l.href=t.googleFontsUrl;document.head.appendChild(l)}
+r.classList.add('js');if(c.intro&&c.intro.enabled!==false)r.classList.add('intro-lock')})();
+</script>
+<noscript><style>#iceIntro{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+
+</head>
+<body>
+<div class="noise"></div><div id="snow" aria-hidden="true"></div>
+<div id="iceIntro" role="dialog" aria-modal="true" aria-labelledby="iceHeading">
+ <canvas id="iceCanvas" aria-hidden="true"></canvas><div class="ice-vignette"></div>
+ <div class="ice-ui">
+  <div class="ice-brand"><i id="iceBrandName" style="font-style:normal">AVERO</i><span id="iceBrandSub">INVITE PROJECT</span></div>
+  <div class="ice-center"><div class="tiny" data-t="iceKicker">A WINTER SECRET</div><h1 id="iceHeading" data-t-html="iceTitle">Բացահայտիր<br>տոնական հրավերը</h1><p data-t="iceText">Մատով մաքրիր սառույցը։ Երբ բացվի մակերեսի կեսը, բաց թող մատդ և թող ձմեռը հալվի…</p><div class="ice-progress"><span id="iceProgress"></span></div><div class="ice-percent" id="icePercent">0% · 50%</div></div>
+  <div class="ice-bottom"><strong data-t="iceHint">ՍԱՀԵՑՐՈՒ ՄԱՏԴ ԷԿՐԱՆԻ ՎՐԱ</strong><span data-t="iceSub">Հպվիր սառույցին և բացիր անակնկալը</span><br><button type="button" class="ice-skip" id="skipIntro" data-t="skip">Բացել անմիջապես</button></div>
+ </div>
+</div>
+<header><a href="#" class="brand"><span id="brandName">AVERO</span><small id="brandSub">INVITE PROJECT</small></a><div class="navright"><button type="button" class="music-btn" id="musicBtn" aria-pressed="false" hidden>♫</button><select class="lang" id="language" aria-label="Language"></select></div></header>
+<main>
+<section class="hero"><div class="aurora"></div><div class="hero-content"><div class="eyebrow" data-t="heroEyebrow">ՁՄԵՌԱՅԻՆ ՀՐԱՎԵՐ · 2026 → 2027</div><h1 data-t-html="heroTitle">Մի գիշեր։<br><em>Հազար հիշողություն։</em></h1><p class="hero-copy" data-t="heroCopy">Այս Նոր տարին եկեք դիմավորենք միասին՝ ձյան փայլի, ջերմ լույսերի, երաժշտության և այն մարդկանց հետ, որոնց ներկայությունը տոնն ավելի գեղեցիկ է դարձնում։</p><div class="hero-chips"><span class="chip" id="dateChip"></span><span class="chip" id="placeChip"></span><span class="chip" data-t="dressChip">✧ FESTIVE / WINTER CHIC</span></div><a href="#rsvp" class="gold-btn" data-t="heroCta">Հաստատել մասնակցությունը ↗</a><div class="countdown" id="countdown"><div class="timebox"><b id="days">00</b><small data-t="days">ՕՐ</small></div><div class="timebox"><b id="hours">00</b><small data-t="hours">ԺԱՄ</small></div><div class="timebox"><b id="minutes">00</b><small data-t="minutes">ՐՈՊԵ</small></div><div class="timebox"><b id="seconds">00</b><small data-t="seconds">ՎԱՅՐԿՅԱՆ</small></div></div></div><div class="scroll-cue" data-t="scroll">SCROLL TO DISCOVER ↓</div></section>
+<section id="experience"><div class="section-head reveal"><div class="eyebrow" data-t="expEye">THE NIGHT EXPERIENCE</div><h2 data-t="expTitle">Մի երեկո՝ լի փոքրիկ հրաշքներով</h2><p data-t="expText">Մթնոլորտ, որը սկսվում է առաջին իսկ պահից և մնում հիշողություններում երկար ժամանակ։</p></div><div class="intro-grid" id="experienceGrid"></div></section>
+<section id="program"><div class="section-head reveal"><div class="eyebrow" data-t="progEye">THE EVENING FLOW</div><h2 data-t="progTitle">Մեր գիշերվա պատմությունը</h2><p data-t="progText">Ժամանակացույցը նախնական է․ ամեն պահ իր փոքրիկ անակնկալն ունի։</p></div><div class="timeline glass reveal" id="timeline"></div></section>
+<section id="menu"><div class="section-head reveal"><div class="eyebrow" data-t="menuEye">A TASTE OF THE NIGHT</div><h2 data-t="menuTitle">Տոնական սեղանի տրամադրությունը</h2><p data-t="menuText">Ստորև ներկայացվածը մենյուի գաղափարային օրինակ է․ վերջնական ցանկը կհաստատվի կազմակերպչի կողմից։</p></div><div class="menu-grid" id="menuGrid"></div></section>
+<section id="moments"><div class="section-head reveal"><div class="eyebrow" data-t="galleryEye">WINTER MEMORIES</div><h2 data-t="galleryTitle">Պահեր, որոնք կուզենանք հիշել</h2><p data-t="galleryText">Տոնական գիշերվա փոքրիկ moodboard-ը։ Հետագայում այստեղ կարող են հայտնվել ռեստորանի իրական լուսանկարները։</p></div><div class="gallery reveal" id="galleryGrid"></div></section>
+<section id="seats"><div class="section-head reveal"><div class="eyebrow" data-t="seatEye">FIND YOUR PLACE</div><h2 data-t="seatTitle">Ընտրիր քո սեղանը</h2><p data-t="seatText">Ընտրիր ազատ սեղանը, նշիր հյուրերի քանակը և ուղարկիր մասնակցության հայտը։ Որոշ սեղաններ արդեն ամրագրված են։</p></div><div class="seating">
+ <div class="seat-meta"><div class="legend"><span><i class="dot free"></i><span data-t="free">Ազատ</span></span><span><i class="dot busy"></i><span data-t="busy">Զբաղված</span></span><span><i class="dot chosen"></i><span data-t="chosen">Քո ընտրությունը</span></span></div><span id="availability"></span></div>
+ <div class="floor"><div class="dance" data-t="dance">✧ DJ / DANCE FLOOR ✧</div><div class="table-grid" id="tableGrid"></div></div>
+ <div class="booking-grid" id="rsvp">
+  <div class="booking-card glass"><h3 data-t="bookTitle">Մասնակցության հայտ</h3><p class="muted" id="selectHint" aria-live="polite" data-t="selectHint">Նախ ընտրիր ազատ սեղան։</p>
+   <form id="rsvpForm" novalidate><div class="field"><label for="guestName" data-t="nameLabel">Անուն և ազգանուն</label><input id="guestName" name="name" maxlength="60" required autocomplete="name" placeholder="..."></div>
+   <div class="field" role="group" aria-labelledby="guestCountLabel"><label id="guestCountLabel" data-t="guestCount">Հյուրերի քանակը</label><div class="counter"><button type="button" id="minus" aria-controls="guestCountNum">−</button><b id="guestCountNum" aria-live="polite">2</b><button type="button" id="plus">+</button></div></div>
+   <div class="field"><label for="guestNote" data-t="noteLabel">Նշում կազմակերպչին (ըստ ցանկության)</label><input id="guestNote" name="note" maxlength="200" autocomplete="off" placeholder="..."></div>
+   <button type="submit" class="gold-btn submit" id="submitRsvp" data-t="sendRsvp">Ուղարկել հայտը ↗</button><div class="status" id="rsvpStatus" role="status" aria-live="polite"></div><p class="local-note" id="localNote" data-t="localOnly" hidden></p></form>
+  </div>
+  <div class="booking-card glass"><h3 data-t="alreadyTitle">Մեզ հետ արդեն կլինեն</h3><p class="muted" data-t="demoNotice">Ցուցադրական հյուրեր՝ կայքի օրինակի համար։ Իրական ամրագրումները միացնելու համար անհրաժեշտ է ընդհանուր սերվեր։</p><div id="guestList"></div></div>
+ </div></div></section>
+<section id="wishes"><div class="section-head reveal"><div class="eyebrow" data-t="wishEye">LEAVE A LITTLE MAGIC</div><h2 data-t="wishTitle">Թող քո մաղթանքը</h2><p data-t="wishText">Գրիր մի փոքրիկ ցանկություն, որը կուզենաս քեզ հետ տանել նոր տարի։</p></div><div class="wish-wrap glass reveal"><form id="wishForm" novalidate><div class="field"><label for="wishName" data-t="wishName">Քո անունը</label><input id="wishName" name="wishName" maxlength="40" autocomplete="nickname" placeholder="..."></div><div class="field"><label for="wishMessage" data-t="wishLabel">Մաղթանք</label><textarea id="wishMessage" name="wish" maxlength="280" required placeholder="..." rows="3"></textarea></div><button type="submit" class="gold-btn" id="addWish" data-t="wishSend">Ավելացնել մաղթանքը ✧</button></form><div class="wish-list" id="wishList"></div></div></section>
+<section id="details"><div class="section-head reveal"><div class="eyebrow" data-t="lastEye">BEFORE YOU ARRIVE</div><h2 data-t="lastTitle">Մի քանի կարևոր մանրուք</h2></div><div class="info-cards"><article class="info-card glass reveal"><h3 data-t="dressTitle">Հագուստի ոճ</h3><p data-t="dressText">Winter chic․ ընտրիր տոնական, հարմարավետ հագուստ՝ ձմեռային երանգներով։</p></article><article class="info-card glass reveal"><h3 data-t="locationTitle">Վայր և հասցե</h3><p id="locationText" data-t="locationText">Ռեստորանի անունն ու հասցեն ավելացրու մինչև հրավերը հրապարակելը։</p><a href="#seats" data-t="locationLink">Ընտրել սեղանը ↗</a></article><article class="info-card glass reveal"><h3 data-t="arrivalTitle">Ժամանում</h3><p data-t="arrivalText">Խնդրում ենք ժամանել մի փոքր շուտ, որպեսզի հասցնենք ողջունել բոլորին։</p></article><article class="info-card glass reveal"><h3 data-t="contactTitle">Կապ կազմակերպչի հետ</h3><p data-t="contactText">Հարցերի կամ փոփոխությունների համար կապ հաստատիր հրավերն ուղարկած անձի հետ։</p><div class="contact-links" id="contactLinks"></div></article></div></section>
+</main>
+<footer><div id="footerCredit">CRAFTED WITH ✦ BY <b>AVERO INVITE PROJECT</b></div><p data-t="footer">Թող նոր տարին սկսվի գեղեցիկ հիշողությունից։</p></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
